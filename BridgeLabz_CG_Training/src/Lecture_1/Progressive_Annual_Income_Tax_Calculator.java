@@ -6,6 +6,7 @@ public class Progressive_Annual_Income_Tax_Calculator {
 
 	public static void main(String[] args) {
 		Scanner sc=new Scanner(System.in);
+		
 		double income = 1400000.00;
         double tax = 0;
 
