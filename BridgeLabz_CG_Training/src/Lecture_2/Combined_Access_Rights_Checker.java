@@ -7,6 +7,7 @@ public class Combined_Access_Rights_Checker {
 	public static void main(String[] args) {
 		
 		 int code = 5;
+		 
 
 	        int view = 1;
 	        int edit = 2;
