@@ -3,12 +3,14 @@ package Lecture_2;
 public class Hotel_Room_Tariff {
 
 	public static void main(String[] args) {
+		
 		char room = 'D';
         int nights = 3;
         boolean peakSeason = true;
         boolean weekend = true;
         boolean breakfast = true;
 
+        
         double rate = 0;
 
         switch (room) {
