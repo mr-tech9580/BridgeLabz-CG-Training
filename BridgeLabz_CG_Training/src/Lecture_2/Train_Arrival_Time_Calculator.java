@@ -8,6 +8,7 @@ public class Train_Arrival_Time_Calculator {
         int minute = 45;
         int duration = 195;
 
+        
         int totalMinutes = (hour * 60) + minute + duration;
 
         int daysAhead = totalMinutes / 1440;
