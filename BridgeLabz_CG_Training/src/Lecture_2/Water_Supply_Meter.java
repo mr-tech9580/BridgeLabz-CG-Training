@@ -17,6 +17,7 @@ public class Water_Supply_Meter {
             charge = (20 * 15) + (30 * 28)
                     + (usage - 50) * 42;
         }
+        
 
         if (usage < 15) {
             rebate = 100;
