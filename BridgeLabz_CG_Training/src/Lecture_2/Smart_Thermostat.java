@@ -3,7 +3,7 @@ package Lecture_2;
 public class Smart_Thermostat {
 
 	public static void main(String[] args) {
-		
+	
 		 char season = 'S';
 	        double temp = 26;
 	        String mode;
