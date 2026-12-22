@@ -6,6 +6,7 @@ public class Exact_change_coin {
 		int paid = 2000;
         int fare = 637;
 
+        
         int change = paid - fare;
 
         int[] notes = {500, 200, 100, 50, 20, 10, 5, 2, 1};
