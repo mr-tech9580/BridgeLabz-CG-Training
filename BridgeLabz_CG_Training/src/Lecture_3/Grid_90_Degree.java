@@ -11,7 +11,6 @@ public class Grid_90_Degree {
 	        };
 
 	        int n = 3;
-
 	        
 	        for (int i = 0; i < n; i++) {
 	            for (int j = i + 1; j < n; j++) {
