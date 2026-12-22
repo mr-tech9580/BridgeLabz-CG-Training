@@ -9,6 +9,7 @@ public class University_Ending_Score {
         int m3 = 90;
 
         int total = m1 + m2 + m3;
+        
 
         double percentage = (total / 300.0) * 100;
         double score = percentage / 10.0;
