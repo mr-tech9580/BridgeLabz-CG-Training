@@ -15,7 +15,7 @@ public class Spiral_Clockwise {
 		 int bottom = 2;
 	     int left = 0;
 	     int right = 2;
-	       
+	      
 	     ArrayList<Integer> spiral = new ArrayList<>();
 
 	     while (top <= bottom && left <= right) {
