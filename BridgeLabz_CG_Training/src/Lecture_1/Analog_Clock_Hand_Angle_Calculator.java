@@ -6,7 +6,6 @@ public class Analog_Clock_Hand_Angle_Calculator {
 
 	public static void main(String[] args) {
 		 Scanner sc = new Scanner(System.in);
-
 	        int hour = 3;
 	        int minute = 30;
 

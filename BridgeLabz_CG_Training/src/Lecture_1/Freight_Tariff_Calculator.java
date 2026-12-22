@@ -6,14 +6,12 @@ public class Freight_Tariff_Calculator {
 
 	public static void main(String[] args) {
 		 Scanner sc = new Scanner(System.in);
-
 	        char zone = 'E';
 	        double weight = 60;
 	        boolean hazardous = true;
 	        boolean priority = true;
 
 	        double rate = 0;
-
 	        switch (zone) {
 	            case 'N':
 	                rate = 12;

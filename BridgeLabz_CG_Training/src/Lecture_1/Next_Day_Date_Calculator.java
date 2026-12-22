@@ -6,11 +6,9 @@ public class Next_Day_Date_Calculator {
 
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
-
         int day = 28;
         int month = 2;
         int year = 2024;
-
         int daysInMonth;
 
         if (month == 2) {
