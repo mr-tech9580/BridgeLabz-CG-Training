@@ -3,7 +3,6 @@ package Lecture_2;
 import java.util.*;
 
 public class Three_Factor_Loan_Approval {
-
 	public static void main(String[] args) {
 		
 		 int score = 780;
