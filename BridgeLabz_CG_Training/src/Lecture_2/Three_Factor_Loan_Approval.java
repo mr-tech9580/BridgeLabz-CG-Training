@@ -1,4 +1,4 @@
-package Problems;
+package Lecture_2;
 
 import java.util.*;
 

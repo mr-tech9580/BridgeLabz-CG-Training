@@ -1,4 +1,4 @@
-package Problems;
+package Lecture_2;
 
 public class Parcel_Delivery {
 

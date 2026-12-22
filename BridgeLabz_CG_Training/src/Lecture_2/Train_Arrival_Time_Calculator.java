@@ -1,4 +1,4 @@
-package Problems;
+package Lecture_2;
 
 public class Train_Arrival_Time_Calculator {
 
