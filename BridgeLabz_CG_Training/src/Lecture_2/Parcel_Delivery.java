@@ -8,6 +8,7 @@ public class Parcel_Delivery {
 	        boolean perishable = false;
 	        boolean express = true;
 	        int distance = 250;
+	        
 
 	        int score = 0;
 
