@@ -9,6 +9,7 @@ public class Freight_Tariff_Calculator {
 	        char zone = 'E';
 	        double weight = 60;
 	        boolean hazardous = true;
+	        
 	        boolean priority = true;
 
 	        double rate = 0;
