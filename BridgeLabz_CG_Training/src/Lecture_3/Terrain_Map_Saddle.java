@@ -1,7 +1,6 @@
 package Lecture_3;
 
 public class Terrain_Map_Saddle {
-
 	public static void main(String[] args) {
 		
 		int[][] matrix = {
