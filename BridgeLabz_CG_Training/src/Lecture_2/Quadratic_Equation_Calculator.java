@@ -10,6 +10,7 @@ public class Quadratic_Equation_Calculator {
 
         double d = b * b - 4 * a * c;
 
+        
         if (d > 0) {
             double root1 = (-b + Math.sqrt(d)) / (2 * a);
             double root2 = (-b - Math.sqrt(d)) / (2 * a);
